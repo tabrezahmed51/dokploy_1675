@@ -149,7 +149,7 @@
 		"tailwind-merge": "^2.6.0",
 		"tailwindcss-animate": "^1.0.7",
 		"toml": "3.0.0",
-		"undici": "^6.27.0",
+		"undici": "^6.29.1",
 		"use-resize-observer": "9.1.0",
 		"ws": "8.23.1",
 		"xterm-addon-fit": "^0.8.0",
